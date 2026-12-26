@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresiscaron" format="2">
+  <advance height="1293" width="571"/>
+  <unicode hex="01DA"/>
+  <anchor x="237" y="0" name="bottom"/>
+  <anchor x="496" y="0" name="ogonek"/>
+  <anchor x="260" y="916" name="top"/>
+  <outline>
+    <component base="u"/>
+    <component base="dieresiscomb" xOffset="38"/>
+    <component base="caroncomb" xOffset="105" yOffset="240"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

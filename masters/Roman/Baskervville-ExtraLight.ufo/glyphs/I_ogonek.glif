@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iogonek" format="2">
+  <advance height="1293" width="374"/>
+  <unicode hex="012E"/>
+  <anchor x="176" y="0" name="bottom"/>
+  <anchor x="281" y="0" name="ogonek"/>
+  <anchor x="186" y="710" name="top"/>
+  <anchor x="-5" y="710" name="topleft"/>
+  <outline>
+    <component base="I"/>
+    <component base="ogonekcomb.case" xOffset="39"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

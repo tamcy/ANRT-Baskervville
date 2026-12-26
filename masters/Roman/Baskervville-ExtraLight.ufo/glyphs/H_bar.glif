@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar" format="2">
+  <advance height="1293" width="840"/>
+  <unicode hex="0126"/>
+  <anchor x="422" y="0" name="bottom"/>
+  <anchor x="419" y="474" name="center"/>
+  <anchor x="214" y="0" name="ogonek"/>
+  <anchor x="427" y="710" name="top"/>
+  <anchor x="-10" y="710" name="topleft"/>
+  <outline>
+    <component base="H"/>
+    <component base="strokelongcomb" xScale="0.65" xOffset="153" yOffset="-63"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>H</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

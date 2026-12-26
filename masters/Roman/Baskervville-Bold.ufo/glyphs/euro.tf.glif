@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="euro.tf" format="2">
+  <advance height="1293" width="560"/>
+  <outline>
+    <contour>
+      <point x="334" y="-11" type="curve" smooth="yes"/>
+      <point x="441" y="-11"/>
+      <point x="518" y="75"/>
+      <point x="532" y="210" type="curve"/>
+      <point x="494" y="216" type="line"/>
+      <point x="483" y="115"/>
+      <point x="429" y="49"/>
+      <point x="357" y="49" type="curve" smooth="yes"/>
+      <point x="274" y="49"/>
+      <point x="235" y="149"/>
+      <point x="235" y="361" type="curve" smooth="yes"/>
+      <point x="235" y="571"/>
+      <point x="275" y="674"/>
+      <point x="357" y="674" type="curve" smooth="yes"/>
+      <point x="427" y="674"/>
+      <point x="469" y="609"/>
+      <point x="491" y="466" type="curve"/>
+      <point x="524" y="466" type="line"/>
+      <point x="523" y="593" type="line"/>
+      <point x="524" y="710" type="line"/>
+      <point x="492" y="710" type="line"/>
+      <point x="488" y="688"/>
+      <point x="483" y="680"/>
+      <point x="474" y="680" type="curve" smooth="yes"/>
+      <point x="468" y="680"/>
+      <point x="459" y="684"/>
+      <point x="444" y="693" type="curve" smooth="yes"/>
+      <point x="408" y="715"/>
+      <point x="378" y="724"/>
+      <point x="348" y="724" type="curve" smooth="yes"/>
+      <point x="205" y="724"/>
+      <point x="93" y="560"/>
+      <point x="93" y="350" type="curve" smooth="yes"/>
+      <point x="93" y="145"/>
+      <point x="197" y="-11"/>
+    </contour>
+    <contour>
+      <point x="16" y="265" type="line"/>
+      <point x="117" y="265" type="line"/>
+      <point x="125" y="315" type="line"/>
+      <point x="39" y="315" type="line"/>
+    </contour>
+    <contour>
+      <point x="29" y="377" type="line"/>
+      <point x="120" y="377" type="line"/>
+      <point x="126" y="427" type="line"/>
+      <point x="52" y="427" type="line"/>
+    </contour>
+    <contour>
+      <point x="172" y="265" type="line"/>
+      <point x="405" y="265" type="line"/>
+      <point x="422" y="315" type="line"/>
+      <point x="177" y="315" type="line"/>
+    </contour>
+    <contour>
+      <point x="174" y="377" type="line"/>
+      <point x="431" y="377" type="line"/>
+      <point x="448" y="427" type="line"/>
+      <point x="177" y="427" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>monoWidth</key>
+        <integer>540</integer>
+        <key>useSpacing</key>
+        <integer>20</integer>
+      </dict>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

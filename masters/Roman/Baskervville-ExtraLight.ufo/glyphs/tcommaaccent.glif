@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcommaaccent" format="2">
+  <advance height="1293" width="329"/>
+  <unicode hex="021B"/>
+  <anchor x="193" y="0" name="bottom"/>
+  <anchor x="165" y="269" name="center"/>
+  <anchor x="157" y="520" name="top"/>
+  <anchor x="216" y="710" name="topright"/>
+  <outline>
+    <component base="t"/>
+    <component base="commaaccentcomb" xOffset="70"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

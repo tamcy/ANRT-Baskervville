@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numbersign" format="2">
+  <advance height="1293" width="746"/>
+  <unicode hex="0023"/>
+  <outline>
+    <contour>
+      <point x="354" y="0" type="line"/>
+      <point x="400" y="0" type="line"/>
+      <point x="605" y="710" type="line"/>
+      <point x="559" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="20" y="228" type="line"/>
+      <point x="203" y="228" type="line"/>
+      <point x="212" y="268" type="line"/>
+      <point x="29" y="268" type="line"/>
+    </contour>
+    <contour>
+      <point x="225" y="228" type="line"/>
+      <point x="436" y="228" type="line"/>
+      <point x="445" y="268" type="line"/>
+      <point x="232" y="268" type="line"/>
+    </contour>
+    <contour>
+      <point x="121" y="0" type="line"/>
+      <point x="168" y="0" type="line"/>
+      <point x="373" y="710" type="line"/>
+      <point x="327" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="79" y="439" type="line"/>
+      <point x="263" y="439" type="line"/>
+      <point x="272" y="479" type="line"/>
+      <point x="88" y="479" type="line"/>
+    </contour>
+    <contour>
+      <point x="457" y="228" type="line"/>
+      <point x="657" y="228" type="line"/>
+      <point x="666" y="268" type="line"/>
+      <point x="465" y="268" type="line"/>
+    </contour>
+    <contour>
+      <point x="285" y="439" type="line"/>
+      <point x="496" y="439" type="line"/>
+      <point x="505" y="479" type="line"/>
+      <point x="293" y="479" type="line"/>
+    </contour>
+    <contour>
+      <point x="518" y="439" type="line"/>
+      <point x="717" y="439" type="line"/>
+      <point x="726" y="479" type="line"/>
+      <point x="525" y="479" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>slash</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>slash</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

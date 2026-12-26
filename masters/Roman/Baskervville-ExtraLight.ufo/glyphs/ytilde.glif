@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ytilde" format="2">
+  <advance height="1293" width="522"/>
+  <unicode hex="1EF9"/>
+  <anchor x="391" y="0" name="bottom"/>
+  <anchor x="271" y="673" name="top"/>
+  <outline>
+    <component base="y"/>
+    <component base="tildecomb" xOffset="74"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

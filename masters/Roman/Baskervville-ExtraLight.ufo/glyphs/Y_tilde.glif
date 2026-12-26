@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ytilde" format="2">
+  <advance height="1293" width="660"/>
+  <unicode hex="1EF8"/>
+  <anchor x="324" y="0" name="bottom"/>
+  <anchor x="356" y="923" name="top"/>
+  <anchor x="-56" y="710" name="topleft"/>
+  <outline>
+    <component base="Y"/>
+    <component base="tildecomb.case" xOffset="149"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

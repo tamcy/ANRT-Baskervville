@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bracketleft.sc" format="2">
+  <advance height="1293" width="294"/>
+  <outline>
+    <contour>
+      <point x="55" y="-140" type="line"/>
+      <point x="239" y="-140" type="line"/>
+      <point x="239" y="-102" type="line"/>
+      <point x="98" y="-102" type="line"/>
+      <point x="98" y="537" type="line"/>
+      <point x="239" y="537" type="line"/>
+      <point x="239" y="575" type="line"/>
+      <point x="55" y="575" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>parenright</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>parenright</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

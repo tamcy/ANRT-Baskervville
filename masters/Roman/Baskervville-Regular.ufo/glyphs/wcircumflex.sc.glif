@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wcircumflex.sc" format="2">
+  <advance height="1293" width="734"/>
+  <anchor x="370" y="0" name="bottom"/>
+  <anchor x="366" y="676" name="top"/>
+  <outline>
+    <component base="w.sc"/>
+    <component base="circumflexcomb.sc" xOffset="211"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

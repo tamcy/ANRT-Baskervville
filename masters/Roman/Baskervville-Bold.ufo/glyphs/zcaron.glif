@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zcaron" format="2">
+  <advance height="1293" width="484"/>
+  <unicode hex="017E"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="243" y="686" name="top"/>
+  <outline>
+    <component base="z"/>
+    <component base="caroncomb" xOffset="88"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macroncomb" format="2">
+  <advance height="1293"/>
+  <unicode hex="0304"/>
+  <anchor x="164" y="436" name="_top"/>
+  <anchor x="164" y="676" name="top"/>
+  <outline>
+    <contour>
+      <point x="50" y="575" type="line"/>
+      <point x="277" y="575" type="line"/>
+      <point x="277" y="615" type="line"/>
+      <point x="50" y="615" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>327</integer>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

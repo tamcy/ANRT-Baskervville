@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="strokelongcomb.sc" format="2">
+  <advance height="1293"/>
+  <anchor x="273" y="368" name="_center"/>
+  <outline>
+    <contour>
+      <point x="35" y="343" type="line"/>
+      <point x="507" y="343" type="line"/>
+      <point x="507" y="393" type="line"/>
+      <point x="35" y="393" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>511</integer>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

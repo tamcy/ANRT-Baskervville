@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eth.sc" format="2">
+  <advance height="1293" width="578"/>
+  <anchor x="268" y="0" name="bottom"/>
+  <anchor x="171" y="229" name="center"/>
+  <anchor x="268" y="457" name="top"/>
+  <outline>
+    <contour>
+      <point x="40" y="215" type="line"/>
+      <point x="327" y="215" type="line"/>
+      <point x="327" y="240" type="line"/>
+      <point x="40" y="240" type="line"/>
+    </contour>
+    <component base="d.sc"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>d.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>d.sc</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

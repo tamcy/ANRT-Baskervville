@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Emacron" format="2">
+  <advance height="1293" width="649"/>
+  <unicode hex="0112"/>
+  <anchor x="353" y="0" name="bottom"/>
+  <anchor x="619" y="0" name="ogonek"/>
+  <anchor x="360" y="908" name="top"/>
+  <anchor x="2" y="710" name="topleft"/>
+  <outline>
+    <component base="E"/>
+    <component base="macroncomb.case" xOffset="196"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

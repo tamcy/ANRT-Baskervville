@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="c.sups" format="2">
+  <advance height="1293" width="402"/>
+  <outline>
+    <contour>
+      <point x="225" y="347" type="curve" smooth="yes"/>
+      <point x="306" y="347"/>
+      <point x="358" y="385"/>
+      <point x="378" y="448" type="curve"/>
+      <point x="356" y="456" type="line"/>
+      <point x="338" y="404"/>
+      <point x="294" y="377"/>
+      <point x="241" y="377" type="curve" smooth="yes"/>
+      <point x="161" y="377"/>
+      <point x="113" y="438"/>
+      <point x="113" y="535" type="curve" smooth="yes"/>
+      <point x="113" y="634"/>
+      <point x="163" y="701"/>
+      <point x="239" y="701" type="curve" smooth="yes"/>
+      <point x="265" y="701"/>
+      <point x="285" y="693"/>
+      <point x="285" y="678" type="curve" smooth="yes"/>
+      <point x="285" y="674"/>
+      <point x="283" y="669"/>
+      <point x="281" y="661" type="curve" smooth="yes"/>
+      <point x="279" y="653"/>
+      <point x="278" y="646"/>
+      <point x="278" y="641" type="curve" smooth="yes"/>
+      <point x="278" y="619"/>
+      <point x="297" y="602"/>
+      <point x="323" y="602" type="curve" smooth="yes"/>
+      <point x="349" y="602"/>
+      <point x="367" y="620"/>
+      <point x="367" y="645" type="curve" smooth="yes"/>
+      <point x="367" y="689"/>
+      <point x="309" y="723"/>
+      <point x="237" y="723" type="curve" smooth="yes"/>
+      <point x="122" y="723"/>
+      <point x="36" y="639"/>
+      <point x="36" y="527" type="curve" smooth="yes"/>
+      <point x="36" y="421"/>
+      <point x="113" y="347"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>height</key>
+        <real>80.7</real>
+        <key>verticalShift</key>
+        <integer>356</integer>
+        <key>weight</key>
+        <integer>-4</integer>
+        <key>width</key>
+        <integer>85</integer>
+      </dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o.sups</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

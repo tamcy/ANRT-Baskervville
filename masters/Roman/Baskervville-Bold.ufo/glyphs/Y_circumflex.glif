@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ycircumflex" format="2">
+  <advance height="1293" width="671"/>
+  <unicode hex="0176"/>
+  <anchor x="330" y="0" name="bottom"/>
+  <anchor x="358" y="908" name="top"/>
+  <anchor x="-50" y="710" name="topleft"/>
+  <outline>
+    <component base="Y"/>
+    <component base="circumflexcomb.case" xOffset="202"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

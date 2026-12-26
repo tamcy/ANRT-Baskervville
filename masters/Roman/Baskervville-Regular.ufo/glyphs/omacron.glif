@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omacron" format="2">
+  <advance height="1293" width="550"/>
+  <unicode hex="014D"/>
+  <anchor x="275" y="0" name="bottom"/>
+  <anchor x="275" y="221" name="center"/>
+  <anchor x="342" y="0" name="ogonek"/>
+  <anchor x="275" y="676" name="top"/>
+  <outline>
+    <component base="o"/>
+    <component base="macroncomb" xOffset="111"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

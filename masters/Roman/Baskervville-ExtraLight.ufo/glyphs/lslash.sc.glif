@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash.sc" format="2">
+  <advance height="1293" width="471"/>
+  <anchor x="237" y="0" name="bottom"/>
+  <anchor x="175" y="228" name="center"/>
+  <anchor x="157" y="456" name="top"/>
+  <anchor x="322" y="456" name="topright"/>
+  <outline>
+    <contour>
+      <point x="320" y="265" type="line"/>
+      <point x="307" y="297" type="line"/>
+      <point x="29" y="171" type="line"/>
+      <point x="36" y="152" type="line"/>
+    </contour>
+    <component base="l.sc"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

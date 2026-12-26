@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zero.tf" format="2">
+  <advance height="1293" width="560"/>
+  <outline>
+    <contour>
+      <point x="281" y="-11" type="curve" smooth="yes"/>
+      <point x="424" y="-11"/>
+      <point x="517" y="135"/>
+      <point x="517" y="357" type="curve" smooth="yes"/>
+      <point x="517" y="579"/>
+      <point x="424" y="724"/>
+      <point x="281" y="724" type="curve" smooth="yes"/>
+      <point x="137" y="724"/>
+      <point x="44" y="579"/>
+      <point x="44" y="357" type="curve" smooth="yes"/>
+      <point x="44" y="134"/>
+      <point x="138" y="-11"/>
+    </contour>
+    <contour>
+      <point x="281" y="15" type="curve" smooth="yes"/>
+      <point x="179" y="15"/>
+      <point x="136" y="117"/>
+      <point x="136" y="356" type="curve" smooth="yes"/>
+      <point x="136" y="596"/>
+      <point x="179" y="699"/>
+      <point x="281" y="699" type="curve" smooth="yes"/>
+      <point x="382" y="699"/>
+      <point x="426" y="595"/>
+      <point x="426" y="356" type="curve" smooth="yes"/>
+      <point x="426" y="118"/>
+      <point x="382" y="15"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>monoWidth</key>
+        <integer>540</integer>
+        <key>useSpacing</key>
+        <integer>30</integer>
+      </dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=figurespace</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

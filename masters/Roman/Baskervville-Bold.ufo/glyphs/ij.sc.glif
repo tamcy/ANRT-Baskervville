@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ij.sc" format="2">
+  <advance height="1293" width="749"/>
+  <anchor x="528" y="0" name="bottom"/>
+  <anchor x="208" y="0" name="ogonek"/>
+  <anchor x="608" y="462" name="top"/>
+  <outline>
+    <component base="i.sc"/>
+    <component base="j.sc" xOffset="314"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

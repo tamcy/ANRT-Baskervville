@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotedblright.sc" format="2">
+  <advance height="1293" width="402"/>
+  <outline>
+    <component base="quoteleft" xScale="-0.8" yScale="-0.8" xOffset="392.0" yOffset="820.0"/>
+    <component base="quoteleft" xScale="-0.8" yScale="-0.8" xOffset="219.0" yOffset="820.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>quotedblright</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>quotedblright</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

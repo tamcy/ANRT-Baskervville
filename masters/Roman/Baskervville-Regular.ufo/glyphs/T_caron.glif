@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcaron" format="2">
+  <advance height="1293" width="744"/>
+  <unicode hex="0164"/>
+  <anchor x="374" y="0" name="bottom"/>
+  <anchor x="372" y="355" name="center"/>
+  <anchor x="377" y="920" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="caroncomb.case" xOffset="223"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

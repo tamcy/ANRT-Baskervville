@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acircumflex.sc" format="2">
+  <advance height="1293" width="517"/>
+  <anchor x="231" y="0" name="bottom"/>
+  <anchor x="447" y="0" name="ogonek"/>
+  <anchor x="256" y="676" name="top"/>
+  <outline>
+    <component base="a.sc"/>
+    <component base="circumflexcomb.sc" xOffset="101"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

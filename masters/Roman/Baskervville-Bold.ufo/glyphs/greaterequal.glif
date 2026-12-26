@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greaterequal" format="2">
+  <advance height="1293" width="560"/>
+  <unicode hex="2265"/>
+  <outline>
+    <contour>
+      <point x="109" y="150" type="line"/>
+      <point x="450" y="296" type="line"/>
+      <point x="451" y="328" type="line"/>
+      <point x="109" y="473" type="line"/>
+      <point x="109" y="409" type="line"/>
+      <point x="397" y="284" type="line"/>
+      <point x="398" y="340" type="line"/>
+      <point x="109" y="216" type="line"/>
+    </contour>
+    <contour>
+      <point x="110" y="56" type="line"/>
+      <point x="449" y="56" type="line"/>
+      <point x="449" y="116" type="line"/>
+      <point x="110" y="116" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=figurespace</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

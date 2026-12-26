@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lozenge" format="2">
+  <advance height="1293" width="560"/>
+  <unicode hex="25CA"/>
+  <outline>
+    <contour>
+      <point x="254" y="-11" type="line"/>
+      <point x="304" y="-11" type="line"/>
+      <point x="542" y="373" type="line"/>
+      <point x="306" y="746" type="line"/>
+      <point x="257" y="746" type="line"/>
+      <point x="18" y="373" type="line"/>
+    </contour>
+    <contour>
+      <point x="280" y="37" type="line"/>
+      <point x="74" y="373" type="line"/>
+      <point x="281" y="697" type="line"/>
+      <point x="487" y="374" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcroat.sc" format="2">
+  <advance height="1293" width="593"/>
+  <anchor x="280" y="0" name="bottom"/>
+  <anchor x="171" y="231" name="center"/>
+  <anchor x="280" y="462" name="top"/>
+  <outline>
+    <component base="eth.sc"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

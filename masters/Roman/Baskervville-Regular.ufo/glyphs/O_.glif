@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="O" format="2">
+  <advance height="1293" width="818"/>
+  <unicode hex="004F"/>
+  <anchor x="410" y="0" name="bottom"/>
+  <anchor x="409" y="356" name="center"/>
+  <anchor x="484" y="0" name="ogonek"/>
+  <anchor x="409" y="710" name="top"/>
+  <anchor x="22" y="710" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="409" y="-11" type="curve" smooth="yes"/>
+      <point x="611" y="-11"/>
+      <point x="756" y="143"/>
+      <point x="756" y="357" type="curve" smooth="yes"/>
+      <point x="756" y="570"/>
+      <point x="611" y="724"/>
+      <point x="409" y="724" type="curve" smooth="yes"/>
+      <point x="207" y="724"/>
+      <point x="62" y="570"/>
+      <point x="62" y="357" type="curve" smooth="yes"/>
+      <point x="62" y="143"/>
+      <point x="207" y="-11"/>
+    </contour>
+    <contour>
+      <point x="409" y="19" type="curve" smooth="yes"/>
+      <point x="246" y="19"/>
+      <point x="164" y="133"/>
+      <point x="164" y="357" type="curve" smooth="yes"/>
+      <point x="164" y="580"/>
+      <point x="247" y="694"/>
+      <point x="409" y="694" type="curve" smooth="yes"/>
+      <point x="571" y="694"/>
+      <point x="654" y="580"/>
+      <point x="654" y="357" type="curve" smooth="yes"/>
+      <point x="654" y="133"/>
+      <point x="572" y="19"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

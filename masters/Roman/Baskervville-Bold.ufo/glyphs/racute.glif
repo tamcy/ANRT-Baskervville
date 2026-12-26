@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="racute" format="2">
+  <advance height="1293" width="448"/>
+  <unicode hex="0155"/>
+  <anchor x="149" y="0" name="bottom"/>
+  <anchor x="229" y="686" name="top"/>
+  <outline>
+    <component base="r"/>
+    <component base="acutecomb" xOffset="116"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

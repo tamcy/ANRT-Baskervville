@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Q" format="2">
+  <advance height="1293" width="804"/>
+  <unicode hex="0051"/>
+  <anchor x="407" y="0" name="bottom"/>
+  <anchor x="406" y="356" name="center"/>
+  <anchor x="481" y="0" name="ogonek"/>
+  <anchor x="410" y="710" name="top"/>
+  <anchor x="19" y="710" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="651" y="-294" type="curve" smooth="yes"/>
+      <point x="743" y="-294"/>
+      <point x="781" y="-232"/>
+      <point x="791" y="-129" type="curve"/>
+      <point x="777" y="-129" type="line"/>
+      <point x="765" y="-213"/>
+      <point x="719" y="-236"/>
+      <point x="671" y="-236" type="curve" smooth="yes"/>
+      <point x="623" y="-236"/>
+      <point x="572" y="-200"/>
+      <point x="524" y="-156" type="curve" smooth="yes"/>
+      <point x="470" y="-108"/>
+      <point x="416" y="-70"/>
+      <point x="331" y="-70" type="curve" smooth="yes"/>
+      <point x="318" y="-70"/>
+      <point x="306" y="-70"/>
+      <point x="284" y="-70" type="curve"/>
+      <point x="289" y="-79" type="line"/>
+      <point x="477" y="8" type="line"/>
+      <point x="426" y="6" type="line"/>
+      <point x="216" y="-90" type="line"/>
+      <point x="270" y="-72" type="line"/>
+      <point x="168" y="-72"/>
+      <point x="92" y="-99"/>
+      <point x="92" y="-151" type="curve" smooth="yes"/>
+      <point x="92" y="-172"/>
+      <point x="103" y="-181"/>
+      <point x="116" y="-181" type="curve" smooth="yes"/>
+      <point x="136" y="-181"/>
+      <point x="155" y="-167"/>
+      <point x="172" y="-151" type="curve" smooth="yes"/>
+      <point x="206" y="-120"/>
+      <point x="223" y="-109"/>
+      <point x="257" y="-88" type="curve"/>
+      <point x="226" y="-100" type="line"/>
+      <point x="321" y="-89"/>
+      <point x="377" y="-130"/>
+      <point x="466" y="-206" type="curve" smooth="yes"/>
+      <point x="507" y="-241"/>
+      <point x="555" y="-294"/>
+    </contour>
+    <component base="O"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

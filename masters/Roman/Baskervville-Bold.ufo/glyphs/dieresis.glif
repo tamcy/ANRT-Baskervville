@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis" format="2">
+  <advance height="1293" width="442"/>
+  <unicode hex="00A8"/>
+  <anchor x="214" y="446" name="_top"/>
+  <anchor x="214" y="686" name="top"/>
+  <outline>
+    <component base="dieresiscomb"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

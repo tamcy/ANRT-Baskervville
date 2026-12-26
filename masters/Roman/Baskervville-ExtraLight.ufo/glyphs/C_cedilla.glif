@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ccedilla" format="2">
+  <advance height="1293" width="717"/>
+  <unicode hex="00C7"/>
+  <anchor x="378" y="0" name="bottom"/>
+  <anchor x="391" y="710" name="top"/>
+  <outline>
+    <component base="C"/>
+    <component base="cedillacomb" xOffset="185"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

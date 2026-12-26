@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="d.sc" format="2">
+  <advance height="1293" width="593"/>
+  <anchor x="280" y="0" name="bottom"/>
+  <anchor x="171" y="231" name="center"/>
+  <anchor x="280" y="462" name="top"/>
+  <outline>
+    <contour>
+      <point x="19" y="-3" type="line"/>
+      <point x="157" y="0" type="line"/>
+      <point x="264" y="0" type="line" smooth="yes"/>
+      <point x="448" y="0"/>
+      <point x="561" y="89"/>
+      <point x="561" y="233" type="curve" smooth="yes"/>
+      <point x="561" y="377"/>
+      <point x="445" y="462"/>
+      <point x="251" y="462" type="curve" smooth="yes"/>
+      <point x="157" y="462" type="line"/>
+      <point x="28" y="465" type="line"/>
+      <point x="28" y="431" type="line"/>
+      <point x="44" y="429" type="line" smooth="yes"/>
+      <point x="81" y="424"/>
+      <point x="86" y="413"/>
+      <point x="86" y="338" type="curve" smooth="yes"/>
+      <point x="86" y="122" type="line" smooth="yes"/>
+      <point x="86" y="49"/>
+      <point x="80" y="39"/>
+      <point x="35" y="33" type="curve" smooth="yes"/>
+      <point x="19" y="31" type="line"/>
+    </contour>
+    <contour>
+      <point x="267" y="41" type="line" smooth="yes"/>
+      <point x="238" y="41"/>
+      <point x="227" y="52"/>
+      <point x="227" y="83" type="curve" smooth="yes"/>
+      <point x="227" y="422" type="line"/>
+      <point x="269" y="422" type="line" smooth="yes"/>
+      <point x="371" y="422"/>
+      <point x="411" y="370"/>
+      <point x="411" y="238" type="curve" smooth="yes"/>
+      <point x="411" y="103"/>
+      <point x="368" y="41"/>
+      <point x="275" y="41" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>i.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o.sc</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

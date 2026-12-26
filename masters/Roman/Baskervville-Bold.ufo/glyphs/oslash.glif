@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oslash" format="2">
+  <advance height="1293" width="560"/>
+  <unicode hex="00F8"/>
+  <anchor x="280" y="0" name="bottom"/>
+  <anchor x="280" y="223" name="center"/>
+  <anchor x="409" y="10" name="ogonek"/>
+  <anchor x="280" y="446" name="top"/>
+  <outline>
+    <component base="o"/>
+    <component base="slashshortcomb" xOffset="45"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

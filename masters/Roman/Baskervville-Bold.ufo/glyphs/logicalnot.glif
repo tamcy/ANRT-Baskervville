@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalnot" format="2">
+  <advance height="1293" width="560"/>
+  <unicode hex="00AC"/>
+  <outline>
+    <contour>
+      <point x="448" y="200" type="line"/>
+      <point x="507" y="200" type="line"/>
+      <point x="507" y="414" type="line"/>
+      <point x="53" y="414" type="line"/>
+      <point x="53" y="355" type="line"/>
+      <point x="448" y="355" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=figurespace</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

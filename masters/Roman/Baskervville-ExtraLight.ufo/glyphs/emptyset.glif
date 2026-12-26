@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emptyset" format="2">
+  <advance height="1293" width="560"/>
+  <unicode hex="2205"/>
+  <outline>
+    <contour>
+      <point x="109" y="-52" type="line"/>
+      <point x="478" y="478" type="line"/>
+      <point x="454" y="496" type="line"/>
+      <point x="83" y="-34" type="line"/>
+    </contour>
+    <contour>
+      <point x="281" y="-6" type="curve" smooth="yes"/>
+      <point x="407" y="-6"/>
+      <point x="509" y="96"/>
+      <point x="509" y="223" type="curve" smooth="yes"/>
+      <point x="509" y="349"/>
+      <point x="407" y="451"/>
+      <point x="281" y="451" type="curve" smooth="yes"/>
+      <point x="154" y="451"/>
+      <point x="52" y="349"/>
+      <point x="52" y="223" type="curve" smooth="yes"/>
+      <point x="52" y="96"/>
+      <point x="154" y="-6"/>
+    </contour>
+    <contour>
+      <point x="283" y="26" type="curve" smooth="yes"/>
+      <point x="173" y="26"/>
+      <point x="87" y="113"/>
+      <point x="87" y="223" type="curve" smooth="yes"/>
+      <point x="87" y="333"/>
+      <point x="173" y="420"/>
+      <point x="283" y="420" type="curve" smooth="yes"/>
+      <point x="389" y="420"/>
+      <point x="476" y="333"/>
+      <point x="476" y="223" type="curve" smooth="yes"/>
+      <point x="476" y="113"/>
+      <point x="389" y="26"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

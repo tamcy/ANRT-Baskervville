@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zerosuperior" format="2">
+  <advance height="1293" width="415"/>
+  <unicode hex="2070"/>
+  <outline>
+    <contour>
+      <point x="208" y="350" type="curve" smooth="yes"/>
+      <point x="319" y="350"/>
+      <point x="398" y="437"/>
+      <point x="398" y="559" type="curve" smooth="yes"/>
+      <point x="398" y="681"/>
+      <point x="319" y="769"/>
+      <point x="208" y="769" type="curve" smooth="yes"/>
+      <point x="97" y="769"/>
+      <point x="17" y="682"/>
+      <point x="17" y="559" type="curve" smooth="yes"/>
+      <point x="17" y="437"/>
+      <point x="97" y="350"/>
+    </contour>
+    <contour>
+      <point x="207" y="381" type="curve" smooth="yes"/>
+      <point x="162" y="381"/>
+      <point x="145" y="430"/>
+      <point x="145" y="559" type="curve" smooth="yes"/>
+      <point x="145" y="689"/>
+      <point x="162" y="738"/>
+      <point x="207" y="738" type="curve" smooth="yes"/>
+      <point x="252" y="738"/>
+      <point x="270" y="688"/>
+      <point x="270" y="559" type="curve" smooth="yes"/>
+      <point x="270" y="430"/>
+      <point x="253" y="381"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>adjustSpace</key>
+        <integer>7</integer>
+        <key>height</key>
+        <integer>57</integer>
+        <key>verticalShift</key>
+        <integer>305</integer>
+        <key>weight</key>
+        <integer>-30</integer>
+        <key>width</key>
+        <integer>62</integer>
+      </dict>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

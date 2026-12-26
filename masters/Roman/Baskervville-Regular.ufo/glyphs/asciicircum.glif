@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum" format="2">
+  <advance height="1293" width="560"/>
+  <unicode hex="005E"/>
+  <outline>
+    <contour>
+      <point x="75" y="348" type="line"/>
+      <point x="125" y="348" type="line"/>
+      <point x="291" y="682" type="line"/>
+      <point x="263" y="682" type="line"/>
+      <point x="435" y="348" type="line"/>
+      <point x="485" y="348" type="line"/>
+      <point x="297" y="710" type="line"/>
+      <point x="257" y="710" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=figurespace</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

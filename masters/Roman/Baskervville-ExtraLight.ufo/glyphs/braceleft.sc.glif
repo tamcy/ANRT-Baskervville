@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="braceleft.sc" format="2">
+  <advance height="1293" width="343"/>
+  <outline>
+    <contour>
+      <point x="286" y="-145" type="curve"/>
+      <point x="286" y="-125" type="line"/>
+      <point x="228" y="-125"/>
+      <point x="196" y="-97"/>
+      <point x="196" y="-45" type="curve" smooth="yes"/>
+      <point x="196" y="-32"/>
+      <point x="196" y="-24"/>
+      <point x="203" y="12" type="curve" smooth="yes"/>
+      <point x="208" y="45"/>
+      <point x="211" y="69"/>
+      <point x="211" y="84" type="curve" smooth="yes"/>
+      <point x="211" y="153"/>
+      <point x="158" y="214"/>
+      <point x="99" y="214" type="curve"/>
+      <point x="99" y="219" type="line"/>
+      <point x="158" y="219"/>
+      <point x="211" y="280"/>
+      <point x="211" y="351" type="curve" smooth="yes"/>
+      <point x="211" y="364"/>
+      <point x="209" y="377"/>
+      <point x="203" y="422" type="curve" smooth="yes"/>
+      <point x="197" y="457"/>
+      <point x="196" y="472"/>
+      <point x="196" y="481" type="curve" smooth="yes"/>
+      <point x="196" y="530"/>
+      <point x="229" y="558"/>
+      <point x="286" y="558" type="curve"/>
+      <point x="286" y="578" type="line"/>
+      <point x="204" y="578"/>
+      <point x="140" y="514"/>
+      <point x="140" y="434" type="curve" smooth="yes"/>
+      <point x="140" y="419"/>
+      <point x="142" y="405"/>
+      <point x="150" y="372" type="curve" smooth="yes"/>
+      <point x="157" y="345"/>
+      <point x="160" y="327"/>
+      <point x="160" y="315" type="curve" smooth="yes"/>
+      <point x="160" y="268"/>
+      <point x="114" y="227"/>
+      <point x="61" y="227" type="curve"/>
+      <point x="61" y="206" type="line"/>
+      <point x="114" y="206"/>
+      <point x="160" y="166"/>
+      <point x="160" y="120" type="curve" smooth="yes"/>
+      <point x="160" y="107"/>
+      <point x="157" y="88"/>
+      <point x="150" y="61" type="curve" smooth="yes"/>
+      <point x="141" y="24"/>
+      <point x="140" y="19"/>
+      <point x="140" y="1" type="curve" smooth="yes"/>
+      <point x="140" y="-81"/>
+      <point x="204" y="-145"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>parenleft</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>parenleft</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

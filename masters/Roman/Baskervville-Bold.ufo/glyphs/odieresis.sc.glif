@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="odieresis.sc" format="2">
+  <advance height="1293" width="615"/>
+  <anchor x="308" y="0" name="bottom"/>
+  <anchor x="308" y="231" name="center"/>
+  <anchor x="406" y="0" name="ogonek"/>
+  <anchor x="308" y="686" name="top"/>
+  <anchor x="503" y="462" name="topright"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="dieresiscomb.sc" xOffset="108"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

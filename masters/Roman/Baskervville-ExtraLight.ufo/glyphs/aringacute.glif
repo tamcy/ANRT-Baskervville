@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aringacute" format="2">
+  <advance height="1293" width="483"/>
+  <unicode hex="01FB"/>
+  <anchor x="147" y="0" name="bottom"/>
+  <anchor x="420" y="0" name="ogonek"/>
+  <anchor x="252" y="913" name="top"/>
+  <outline>
+    <component base="a"/>
+    <component base="ringcomb" xOffset="102"/>
+    <component base="acutecomb" xOffset="147" yOffset="240"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

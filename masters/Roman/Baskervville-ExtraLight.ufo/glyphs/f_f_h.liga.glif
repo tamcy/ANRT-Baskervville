@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f_f_h.liga" format="2">
+  <advance height="1293" width="1149"/>
+  <anchor x="498" y="0" name="bottom_1"/>
+  <anchor x="932" y="0" name="bottom_2"/>
+  <anchor x="715" y="0" name="caret_1"/>
+  <anchor x="498" y="710" name="top_1"/>
+  <anchor x="932" y="710" name="top_2"/>
+  <outline>
+    <component base="f_h.liga" xOffset="281"/>
+    <component base="_f"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>f_h.liga</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>f</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>h</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

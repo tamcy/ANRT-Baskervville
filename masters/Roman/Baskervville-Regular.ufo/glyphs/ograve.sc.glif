@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ograve.sc" format="2">
+  <advance height="1293" width="605"/>
+  <anchor x="303" y="0" name="bottom"/>
+  <anchor x="303" y="230" name="center"/>
+  <anchor x="423" y="0" name="ogonek"/>
+  <anchor x="303" y="676" name="top"/>
+  <anchor x="508" y="457" name="topright"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="gravecomb.sc" xOffset="158"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

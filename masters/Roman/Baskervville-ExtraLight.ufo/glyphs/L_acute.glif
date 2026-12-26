@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lacute" format="2">
+  <advance height="1293" width="648"/>
+  <unicode hex="0139"/>
+  <anchor x="356" y="0" name="bottom"/>
+  <anchor x="226" y="362" name="center"/>
+  <anchor x="225" y="923" name="top"/>
+  <anchor x="406" y="710" name="topright"/>
+  <outline>
+    <component base="L"/>
+    <component base="acutecomb.case" xOffset="109"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.verticalOrigin</key>
+      <integer>998</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb.case" format="2">
+  <anchor x="246" y="710" name="_top"/>
+  <anchor x="270" y="920" name="top"/>
+  <outline>
+    <contour>
+      <point x="269" y="760" type="line"/>
+      <point x="305" y="940" type="line"/>
+      <point x="241" y="940" type="line"/>
+      <point x="262" y="760" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>161</integer>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

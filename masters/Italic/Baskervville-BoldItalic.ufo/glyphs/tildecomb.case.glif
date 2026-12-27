@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb.case" format="2">
+  <anchor x="371" y="710" name="_top"/>
+  <anchor x="443" y="920" name="top"/>
+  <outline>
+    <contour>
+      <point x="449" y="781" type="curve" smooth="yes"/>
+      <point x="520" y="781"/>
+      <point x="563" y="836"/>
+      <point x="587" y="910" type="curve"/>
+      <point x="558" y="910" type="line"/>
+      <point x="550" y="884"/>
+      <point x="526" y="869"/>
+      <point x="501" y="869" type="curve" smooth="yes"/>
+      <point x="484" y="869"/>
+      <point x="466" y="875"/>
+      <point x="450" y="884" type="curve" smooth="yes"/>
+      <point x="410" y="907" type="line" smooth="yes"/>
+      <point x="391" y="918"/>
+      <point x="372" y="926"/>
+      <point x="354" y="926" type="curve" smooth="yes"/>
+      <point x="283" y="926"/>
+      <point x="239" y="866"/>
+      <point x="215" y="792" type="curve"/>
+      <point x="244" y="792" type="line"/>
+      <point x="252" y="817"/>
+      <point x="275" y="838"/>
+      <point x="308" y="838" type="curve" smooth="yes"/>
+      <point x="324" y="838"/>
+      <point x="340" y="833"/>
+      <point x="355" y="824" type="curve" smooth="yes"/>
+      <point x="399" y="798" type="line" smooth="yes"/>
+      <point x="415" y="788"/>
+      <point x="433" y="781"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>394</integer>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

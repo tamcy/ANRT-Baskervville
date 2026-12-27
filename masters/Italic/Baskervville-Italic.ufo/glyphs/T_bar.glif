@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tbar" format="2">
+  <advance width="741"/>
+  <unicode hex="0166"/>
+  <anchor x="310" y="0" name="bottom"/>
+  <anchor x="420" y="355" name="center"/>
+  <anchor x="529" y="710" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="strokeshortcomb.case" xScale="1.0911" xOffset="104" yOffset="-12"/>
+  </outline>
+</glyph>

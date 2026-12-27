@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb.case" format="2">
+  <anchor x="312" y="710" name="_top"/>
+  <anchor x="359" y="920" name="top"/>
+  <outline>
+    <contour>
+      <point x="330" y="781" type="curve" smooth="yes"/>
+      <point x="395" y="781"/>
+      <point x="445" y="820"/>
+      <point x="468" y="897" type="curve" smooth="yes"/>
+      <point x="475" y="920" type="line"/>
+      <point x="434" y="920" type="line"/>
+      <point x="432" y="915" type="line" smooth="yes"/>
+      <point x="418" y="880"/>
+      <point x="390" y="871"/>
+      <point x="349" y="871" type="curve" smooth="yes"/>
+      <point x="296" y="871"/>
+      <point x="287" y="884"/>
+      <point x="293" y="915" type="curve" smooth="yes"/>
+      <point x="294" y="920" type="line"/>
+      <point x="256" y="920" type="line"/>
+      <point x="244" y="897" type="line" smooth="yes"/>
+      <point x="207" y="825"/>
+      <point x="250" y="781"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>299</integer>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aringacute" format="2">
+  <advance width="536"/>
+  <unicode hex="01FB"/>
+  <anchor x="196" y="0" name="bottom"/>
+  <anchor x="440" y="0" name="ogonek"/>
+  <anchor x="488" y="920" name="top"/>
+  <outline>
+    <component base="a"/>
+    <component base="ringcomb" xOffset="120"/>
+    <component base="acutecomb" xOffset="239" yOffset="240"/>
+  </outline>
+</glyph>

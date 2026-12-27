@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period" format="2">
+  <advance width="278"/>
+  <unicode hex="002E"/>
+  <outline>
+    <contour>
+      <point x="90" y="-14" type="curve" smooth="yes"/>
+      <point x="137" y="-14"/>
+      <point x="174" y="23"/>
+      <point x="174" y="70" type="curve" smooth="yes"/>
+      <point x="174" y="115"/>
+      <point x="137" y="152"/>
+      <point x="90" y="152" type="curve" smooth="yes"/>
+      <point x="42" y="152"/>
+      <point x="4" y="116"/>
+      <point x="4" y="70" type="curve" smooth="yes"/>
+      <point x="4" y="23"/>
+      <point x="41" y="-14"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

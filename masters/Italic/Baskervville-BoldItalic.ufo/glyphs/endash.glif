@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endash" format="2">
+  <advance width="554"/>
+  <unicode hex="2013"/>
+  <outline>
+    <contour>
+      <point x="36" y="255" type="line"/>
+      <point x="539" y="255" type="line"/>
+      <point x="558" y="315" type="line"/>
+      <point x="55" y="315" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

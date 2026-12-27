@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="multiply" format="2">
+  <advance width="560"/>
+  <unicode hex="00D7"/>
+  <outline>
+    <contour>
+      <point x="146" y="87" type="line"/>
+      <point x="300" y="241" type="line"/>
+      <point x="454" y="87" type="line"/>
+      <point x="497" y="130" type="line"/>
+      <point x="343" y="284" type="line"/>
+      <point x="497" y="438" type="line"/>
+      <point x="454" y="481" type="line"/>
+      <point x="300" y="327" type="line"/>
+      <point x="146" y="481" type="line"/>
+      <point x="103" y="438" type="line"/>
+      <point x="257" y="284" type="line"/>
+      <point x="103" y="130" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=figurespace</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

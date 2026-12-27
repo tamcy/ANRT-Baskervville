@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oslash" format="2">
+  <advance width="541"/>
+  <unicode hex="00F8"/>
+  <anchor x="202" y="0" name="bottom"/>
+  <anchor x="269" y="222" name="center"/>
+  <anchor x="319" y="0" name="ogonek"/>
+  <anchor x="343" y="446" name="top"/>
+  <anchor x="476" y="446" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="slashshortcomb" xOffset="84" yOffset="2"/>
+  </outline>
+</glyph>

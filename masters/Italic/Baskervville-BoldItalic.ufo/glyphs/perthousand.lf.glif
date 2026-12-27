@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="perthousand.lf" format="2">
+  <advance width="1106"/>
+  <outline>
+    <contour>
+      <point x="836" y="-10" type="curve" smooth="yes"/>
+      <point x="949" y="-10"/>
+      <point x="1051" y="70"/>
+      <point x="1051" y="159" type="curve" smooth="yes"/>
+      <point x="1051" y="225"/>
+      <point x="995" y="267"/>
+      <point x="909" y="267" type="curve" smooth="yes"/>
+      <point x="795" y="267"/>
+      <point x="694" y="188"/>
+      <point x="694" y="99" type="curve" smooth="yes"/>
+      <point x="694" y="33"/>
+      <point x="750" y="-10"/>
+    </contour>
+    <contour>
+      <point x="830" y="26" type="curve" smooth="yes"/>
+      <point x="800" y="26"/>
+      <point x="784" y="48"/>
+      <point x="786" y="85" type="curve" smooth="yes"/>
+      <point x="787" y="107"/>
+      <point x="794" y="133"/>
+      <point x="805" y="156" type="curve" smooth="yes"/>
+      <point x="826" y="201"/>
+      <point x="862" y="231"/>
+      <point x="895" y="231" type="curve" smooth="yes"/>
+      <point x="924" y="231"/>
+      <point x="940" y="209"/>
+      <point x="938" y="172" type="curve" smooth="yes"/>
+      <point x="937" y="150"/>
+      <point x="930" y="124"/>
+      <point x="919" y="101" type="curve" smooth="yes"/>
+      <point x="897" y="55"/>
+      <point x="863" y="26"/>
+    </contour>
+    <component base="percent.lf"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CPP</string>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+    </dict>
+  </lib>
+</glyph>

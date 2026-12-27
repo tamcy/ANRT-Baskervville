@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedabovecomb" format="2">
+  <unicode hex="0312"/>
+  <anchor x="187" y="440" name="_top"/>
+  <anchor x="261" y="680" name="top"/>
+  <outline>
+    <contour>
+      <point x="311" y="712" type="line"/>
+      <point x="206" y="693"/>
+      <point x="166" y="630"/>
+      <point x="166" y="579" type="curve" smooth="yes"/>
+      <point x="166" y="539"/>
+      <point x="190" y="506"/>
+      <point x="227" y="506" type="curve" smooth="yes"/>
+      <point x="258" y="506"/>
+      <point x="277" y="528"/>
+      <point x="277" y="554" type="curve" smooth="yes"/>
+      <point x="277" y="579"/>
+      <point x="259" y="600"/>
+      <point x="234" y="600" type="curve" smooth="yes"/>
+      <point x="209" y="600"/>
+      <point x="197" y="582"/>
+      <point x="197" y="569" type="curve" smooth="yes"/>
+      <point x="197" y="558"/>
+      <point x="203" y="548"/>
+      <point x="214" y="548" type="curve"/>
+      <point x="212" y="569" type="line"/>
+      <point x="189" y="538" type="line"/>
+      <point x="214" y="543" type="line"/>
+      <point x="195" y="543"/>
+      <point x="189" y="558"/>
+      <point x="189" y="579" type="curve" smooth="yes"/>
+      <point x="189" y="639"/>
+      <point x="247" y="680"/>
+      <point x="314" y="692" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>233</integer>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

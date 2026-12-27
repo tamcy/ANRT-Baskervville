@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ygrave" format="2">
+  <advance width="663"/>
+  <unicode hex="1EF2"/>
+  <anchor x="292" y="0" name="bottom"/>
+  <anchor x="526" y="920" name="top"/>
+  <outline>
+    <component base="Y"/>
+    <component base="gravecomb.case" xOffset="245"/>
+  </outline>
+</glyph>

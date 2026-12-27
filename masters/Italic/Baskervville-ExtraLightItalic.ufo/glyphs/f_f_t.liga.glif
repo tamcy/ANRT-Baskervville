@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f_f_t.liga" format="2">
+  <advance width="880"/>
+  <outline>
+    <contour>
+      <point x="683" y="-14" type="curve" smooth="yes"/>
+      <point x="724" y="-14"/>
+      <point x="773" y="18"/>
+      <point x="804" y="67" type="curve"/>
+      <point x="789" y="77" type="line"/>
+      <point x="767" y="40"/>
+      <point x="734" y="12"/>
+      <point x="710" y="12" type="curve" smooth="yes"/>
+      <point x="685" y="12"/>
+      <point x="681" y="36"/>
+      <point x="694" y="76" type="curve" smooth="yes"/>
+      <point x="840" y="522" type="line"/>
+      <point x="788" y="522" type="line"/>
+      <point x="651" y="105" type="line" smooth="yes"/>
+      <point x="627" y="30"/>
+      <point x="635" y="-14"/>
+    </contour>
+    <contour>
+      <point x="611" y="419" type="line"/>
+      <point x="757" y="419" type="line"/>
+      <point x="765" y="438" type="line"/>
+      <point x="617" y="438" type="line"/>
+    </contour>
+    <contour>
+      <point x="781" y="419" type="line"/>
+      <point x="885" y="419" type="line"/>
+      <point x="892" y="438" type="line"/>
+      <point x="790" y="438" type="line"/>
+    </contour>
+    <component base="_f.init"/>
+    <component base="_f.fin" xOffset="268"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>f</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>t</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PCCPP</string>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+    </dict>
+  </lib>
+</glyph>

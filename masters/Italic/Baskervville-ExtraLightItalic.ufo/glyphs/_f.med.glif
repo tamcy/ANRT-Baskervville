@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_f.med" format="2">
+  <advance width="336"/>
+  <outline>
+    <contour>
+      <point x="-97" y="-289" type="curve" smooth="yes"/>
+      <point x="-15" y="-289"/>
+      <point x="35" y="-248"/>
+      <point x="73" y="-134" type="curve" smooth="yes"/>
+      <point x="274" y="487" type="line" smooth="yes"/>
+      <point x="321" y="631"/>
+      <point x="386" y="702"/>
+      <point x="468" y="702" type="curve" smooth="yes"/>
+      <point x="536" y="702"/>
+      <point x="579" y="666"/>
+      <point x="590" y="587" type="curve"/>
+      <point x="616" y="666" type="line"/>
+      <point x="593" y="700"/>
+      <point x="537" y="724"/>
+      <point x="467" y="724" type="curve" smooth="yes"/>
+      <point x="358" y="724"/>
+      <point x="283" y="666"/>
+      <point x="238" y="529" type="curve" smooth="yes"/>
+      <point x="22" y="-125" type="line" smooth="yes"/>
+      <point x="-14" y="-233"/>
+      <point x="-44" y="-271"/>
+      <point x="-99" y="-271" type="curve" smooth="yes"/>
+      <point x="-154" y="-271"/>
+      <point x="-191" y="-235"/>
+      <point x="-216" y="-152" type="curve"/>
+      <point x="-255" y="-193" type="line"/>
+      <point x="-235" y="-249"/>
+      <point x="-175" y="-289"/>
+    </contour>
+    <contour>
+      <point x="108" y="419" type="line"/>
+      <point x="214" y="419" type="line"/>
+      <point x="221" y="438" type="line"/>
+      <point x="115" y="438" type="line"/>
+    </contour>
+    <contour>
+      <point x="237" y="419" type="line"/>
+      <point x="361" y="419" type="line"/>
+      <point x="367" y="438" type="line"/>
+      <point x="246" y="438" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

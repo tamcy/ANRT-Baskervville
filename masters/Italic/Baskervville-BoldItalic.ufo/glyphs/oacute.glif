@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oacute" format="2">
+  <advance width="541"/>
+  <unicode hex="00F3"/>
+  <anchor x="202" y="0" name="bottom"/>
+  <anchor x="269" y="222" name="center"/>
+  <anchor x="319" y="0" name="ogonek"/>
+  <anchor x="443" y="686" name="top"/>
+  <anchor x="476" y="446" name="topright"/>
+  <outline>
+    <component base="o"/>
+    <component base="acutecomb" xOffset="174"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>top</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>acutecomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

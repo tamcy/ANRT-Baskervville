@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divide" format="2">
+  <advance width="560"/>
+  <unicode hex="00F7"/>
+  <outline>
+    <contour>
+      <point x="83" y="264" type="line"/>
+      <point x="519" y="264" type="line"/>
+      <point x="519" y="304" type="line"/>
+      <point x="83" y="304" type="line"/>
+    </contour>
+    <contour>
+      <point x="303" y="51" type="curve" smooth="yes"/>
+      <point x="331" y="51"/>
+      <point x="353" y="74"/>
+      <point x="353" y="102" type="curve" smooth="yes"/>
+      <point x="353" y="129"/>
+      <point x="331" y="151"/>
+      <point x="303" y="151" type="curve" smooth="yes"/>
+      <point x="273" y="151"/>
+      <point x="251" y="129"/>
+      <point x="251" y="102" type="curve" smooth="yes"/>
+      <point x="251" y="74"/>
+      <point x="273" y="51"/>
+    </contour>
+    <contour>
+      <point x="301" y="415" type="curve" smooth="yes"/>
+      <point x="329" y="415"/>
+      <point x="351" y="438"/>
+      <point x="351" y="466" type="curve" smooth="yes"/>
+      <point x="351" y="493"/>
+      <point x="329" y="515"/>
+      <point x="301" y="515" type="curve" smooth="yes"/>
+      <point x="271" y="515"/>
+      <point x="249" y="493"/>
+      <point x="249" y="466" type="curve" smooth="yes"/>
+      <point x="249" y="438"/>
+      <point x="271" y="415"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=figurespace</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

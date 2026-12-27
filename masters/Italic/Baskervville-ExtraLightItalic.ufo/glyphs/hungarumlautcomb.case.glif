@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlautcomb.case" format="2">
+  <anchor x="293" y="710" name="_top"/>
+  <anchor x="358" y="920" name="top"/>
+  <outline>
+    <contour>
+      <point x="239" y="760" type="line"/>
+      <point x="246" y="760" type="line"/>
+      <point x="375" y="940" type="line"/>
+      <point x="307" y="940" type="line"/>
+    </contour>
+    <contour>
+      <point x="359" y="760" type="line"/>
+      <point x="366" y="760" type="line"/>
+      <point x="495" y="940" type="line"/>
+      <point x="427" y="940" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>332</integer>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

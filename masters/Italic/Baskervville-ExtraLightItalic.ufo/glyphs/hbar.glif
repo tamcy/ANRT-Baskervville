@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar" format="2">
+  <advance width="509"/>
+  <unicode hex="0127"/>
+  <anchor x="185" y="0" name="bottom"/>
+  <anchor x="245" y="570" name="center"/>
+  <anchor x="388" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="115" y="563" type="line"/>
+      <point x="395" y="563" type="line"/>
+      <point x="402" y="582" type="line"/>
+      <point x="121" y="582" type="line"/>
+    </contour>
+    <component base="h"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+    </dict>
+  </lib>
+</glyph>

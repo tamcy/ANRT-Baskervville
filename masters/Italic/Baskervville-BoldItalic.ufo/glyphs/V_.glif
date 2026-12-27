@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="V" format="2">
+  <advance width="713"/>
+  <unicode hex="0056"/>
+  <anchor x="319" y="0" name="bottom"/>
+  <anchor x="533" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="260" y="0" type="line"/>
+      <point x="364" y="0" type="line"/>
+      <point x="731" y="557" type="line" smooth="yes"/>
+      <point x="794" y="653"/>
+      <point x="810" y="667"/>
+      <point x="859" y="672" type="curve" smooth="yes"/>
+      <point x="869" y="673" type="line"/>
+      <point x="882" y="713" type="line"/>
+      <point x="761" y="711" type="line"/>
+      <point x="640" y="713" type="line"/>
+      <point x="627" y="673" type="line"/>
+      <point x="658" y="671" type="line" smooth="yes"/>
+      <point x="711" y="667"/>
+      <point x="715" y="620"/>
+      <point x="667" y="550" type="curve" smooth="yes"/>
+      <point x="352" y="75" type="line"/>
+      <point x="404" y="75" type="line"/>
+      <point x="370" y="587" type="line" smooth="yes"/>
+      <point x="367" y="637"/>
+      <point x="389" y="667"/>
+      <point x="431" y="671" type="curve" smooth="yes"/>
+      <point x="453" y="673" type="line"/>
+      <point x="466" y="713" type="line"/>
+      <point x="297" y="710" type="line"/>
+      <point x="159" y="713" type="line"/>
+      <point x="146" y="673" type="line"/>
+      <point x="167" y="671" type="line" smooth="yes"/>
+      <point x="203" y="667"/>
+      <point x="214" y="653"/>
+      <point x="217" y="607" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

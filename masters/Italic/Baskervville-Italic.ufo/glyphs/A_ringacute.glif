@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aringacute" format="2">
+  <advance width="662"/>
+  <unicode hex="01FA"/>
+  <anchor x="252" y="0" name="bottom"/>
+  <anchor x="570" y="0" name="ogonek"/>
+  <anchor x="617" y="1070" name="top"/>
+  <anchor x="552" y="860" name="top_ring"/>
+  <outline>
+    <component base="A"/>
+    <component base="ringcomb.case" xOffset="211" yOffset="-56"/>
+    <component base="acutecomb.case" xOffset="288" yOffset="150"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>top_ring</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>ringcomb.case</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

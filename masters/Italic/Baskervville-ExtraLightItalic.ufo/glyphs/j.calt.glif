@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j.calt" format="2">
+  <advance width="264"/>
+  <anchor x="185" y="440" name="_top"/>
+  <anchor x="239" y="680" name="top"/>
+  <outline>
+    <contour>
+      <point x="-110" y="-289" type="curve" smooth="yes"/>
+      <point x="-22" y="-289"/>
+      <point x="17" y="-249"/>
+      <point x="56" y="-130" type="curve" smooth="yes"/>
+      <point x="241" y="441" type="line"/>
+      <point x="96" y="438" type="line"/>
+      <point x="91" y="419" type="line"/>
+      <point x="122" y="419" type="line" smooth="yes"/>
+      <point x="170" y="419"/>
+      <point x="178" y="402"/>
+      <point x="160" y="347" type="curve" smooth="yes"/>
+      <point x="1" y="-133" type="line" smooth="yes"/>
+      <point x="-35" y="-242"/>
+      <point x="-59" y="-271"/>
+      <point x="-111" y="-271" type="curve" smooth="yes"/>
+      <point x="-145" y="-271"/>
+      <point x="-168" y="-256"/>
+      <point x="-190" y="-217" type="curve"/>
+      <point x="-235" y="-247" type="line"/>
+      <point x="-207" y="-274"/>
+      <point x="-163" y="-289"/>
+    </contour>
+    <component base="dotaccentcomb" xOffset="6" yOffset="2"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>j</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>j</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+    </dict>
+  </lib>
+</glyph>

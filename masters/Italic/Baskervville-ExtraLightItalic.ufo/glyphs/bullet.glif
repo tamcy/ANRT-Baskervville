@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bullet" format="2">
+  <advance width="300"/>
+  <unicode hex="2022"/>
+  <outline>
+    <contour>
+      <point x="194" y="264" type="curve" smooth="yes"/>
+      <point x="245" y="264"/>
+      <point x="285" y="305"/>
+      <point x="285" y="356" type="curve" smooth="yes"/>
+      <point x="285" y="407"/>
+      <point x="245" y="447"/>
+      <point x="194" y="447" type="curve" smooth="yes"/>
+      <point x="143" y="447"/>
+      <point x="102" y="407"/>
+      <point x="102" y="356" type="curve" smooth="yes"/>
+      <point x="102" y="305"/>
+      <point x="143" y="264"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=300</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

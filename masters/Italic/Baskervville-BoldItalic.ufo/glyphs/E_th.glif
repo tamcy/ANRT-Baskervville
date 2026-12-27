@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth" format="2">
+  <advance width="799"/>
+  <unicode hex="00D0"/>
+  <anchor x="298" y="0" name="bottom"/>
+  <anchor x="279" y="367" name="center"/>
+  <anchor x="529" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="69" y="342" type="line"/>
+      <point x="483" y="342" type="line"/>
+      <point x="500" y="392" type="line"/>
+      <point x="86" y="392" type="line"/>
+    </contour>
+    <component base="D"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+    </dict>
+  </lib>
+</glyph>

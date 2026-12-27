@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ycircumflex.ss02" format="2">
+  <advance width="668"/>
+  <anchor x="269" y="0" name="bottom"/>
+  <anchor x="546" y="920" name="top"/>
+  <outline>
+    <component base="Y.ss02"/>
+    <component base="circumflexcomb.case" xOffset="148"/>
+  </outline>
+</glyph>

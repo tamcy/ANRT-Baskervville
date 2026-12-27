@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="200" maximum="900" default="400">
+      <map input="200" output="67"/>
+      <map input="400" output="85"/>
+      <map input="900" output="155"/>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="Baskervville-ExtraLightItalic.ufo" name="Baskervville ExtraLight Italic" familyname="Baskervville" stylename="ExtraLight Italic">
+      <location>
+        <dimension name="Weight" xvalue="67"/>
+      </location>
+    </source>
+    <source filename="Baskervville-Italic.ufo" name="Baskervville Italic" familyname="Baskervville" stylename="Italic">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="85"/>
+      </location>
+    </source>
+    <source filename="Baskervville-BoldItalic.ufo" name="Baskervville Bold Italic" familyname="Baskervville" stylename="Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="155"/>
+      </location>
+    </source>
+  </sources>
+</designspace>

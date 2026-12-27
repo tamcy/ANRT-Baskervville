@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_T.sups" format="2">
+  <advance width="415"/>
+  <anchor x="257" y="356" name="bottom"/>
+  <anchor x="313" y="534" name="center"/>
+  <anchor x="375" y="711" name="top"/>
+  <outline>
+    <contour>
+      <point x="163" y="355" type="line"/>
+      <point x="258" y="356" type="line"/>
+      <point x="355" y="355" type="line"/>
+      <point x="359" y="369" type="line"/>
+      <point x="339" y="370" type="line" smooth="yes"/>
+      <point x="299" y="372"/>
+      <point x="293" y="390"/>
+      <point x="301" y="415" type="curve" smooth="yes"/>
+      <point x="396" y="706" type="line"/>
+      <point x="343" y="706" type="line"/>
+      <point x="247" y="412" type="line" smooth="yes"/>
+      <point x="237" y="382"/>
+      <point x="220" y="372"/>
+      <point x="181" y="370" type="curve" smooth="yes"/>
+      <point x="169" y="369" type="line"/>
+    </contour>
+    <contour>
+      <point x="519" y="606" type="curve"/>
+      <point x="534" y="608" type="line"/>
+      <point x="531" y="672" type="line"/>
+      <point x="531" y="713" type="line"/>
+      <point x="370" y="711" type="line"/>
+      <point x="194" y="713" type="line"/>
+      <point x="156" y="612" type="line"/>
+      <point x="171" y="610" type="line"/>
+      <point x="214" y="680"/>
+      <point x="232" y="694"/>
+      <point x="283" y="694" type="curve" smooth="yes"/>
+      <point x="343" y="694" type="line"/>
+      <point x="392" y="696" type="line"/>
+      <point x="448" y="695" type="line" smooth="yes"/>
+      <point x="486" y="692"/>
+      <point x="510" y="668"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>adjustSpace</key>
+        <integer>10</integer>
+        <key>height</key>
+        <integer>50</integer>
+        <key>verticalShift</key>
+        <integer>356</integer>
+        <key>weight</key>
+        <integer>-18</integer>
+        <key>width</key>
+        <integer>53</integer>
+      </dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

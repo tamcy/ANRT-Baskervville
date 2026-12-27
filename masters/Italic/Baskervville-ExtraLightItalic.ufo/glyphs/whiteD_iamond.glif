@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="whiteDiamond" format="2">
+  <advance width="300"/>
+  <unicode hex="25C7"/>
+  <outline>
+    <contour>
+      <point x="193" y="241" type="line"/>
+      <point x="303" y="356" type="line"/>
+      <point x="193" y="470" type="line"/>
+      <point x="85" y="356" type="line"/>
+    </contour>
+    <contour>
+      <point x="193" y="284" type="line"/>
+      <point x="126" y="356" type="line"/>
+      <point x="193" y="427" type="line"/>
+      <point x="262" y="356" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=300</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

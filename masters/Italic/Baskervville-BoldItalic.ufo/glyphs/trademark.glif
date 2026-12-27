@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="trademark" format="2">
+  <advance width="957"/>
+  <unicode hex="2122"/>
+  <anchor x="758" y="356" name="bottom"/>
+  <anchor x="310" y="534" name="center"/>
+  <anchor x="920" y="711" name="top"/>
+  <outline>
+    <component base="_T.sups"/>
+    <component base="_M.sups" xOffset="407"/>
+  </outline>
+</glyph>

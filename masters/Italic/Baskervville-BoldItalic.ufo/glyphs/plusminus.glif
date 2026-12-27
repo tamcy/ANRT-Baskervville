@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plusminus" format="2">
+  <advance width="560"/>
+  <unicode hex="00B1"/>
+  <outline>
+    <contour>
+      <point x="243" y="186" type="line"/>
+      <point x="305" y="186" type="line"/>
+      <point x="305" y="293" type="line"/>
+      <point x="440" y="293" type="line"/>
+      <point x="440" y="353" type="line"/>
+      <point x="305" y="353" type="line"/>
+      <point x="305" y="459" type="line"/>
+      <point x="243" y="459" type="line"/>
+      <point x="243" y="353" type="line"/>
+      <point x="107" y="353" type="line"/>
+      <point x="107" y="293" type="line"/>
+      <point x="243" y="293" type="line"/>
+    </contour>
+    <contour>
+      <point x="106" y="55" type="line"/>
+      <point x="440" y="55" type="line"/>
+      <point x="440" y="115" type="line"/>
+      <point x="106" y="115" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>=figurespace</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

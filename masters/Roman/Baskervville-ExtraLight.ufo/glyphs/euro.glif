@@ -48,21 +48,21 @@
     </contour>
     <contour>
       <point x="85" y="390" type="line"/>
-      <point x="176" y="390" type="line"/>
-      <point x="177" y="417" type="line"/>
+      <point x="185" y="390" type="line"/>
+      <point x="186" y="417" type="line"/>
       <point x="103" y="417" type="line"/>
     </contour>
     <contour>
-      <point x="269" y="282" type="line"/>
+      <point x="259" y="282" type="line"/>
       <point x="568" y="282" type="line"/>
       <point x="580" y="309" type="line"/>
-      <point x="263" y="309" type="line"/>
+      <point x="253" y="309" type="line"/>
     </contour>
     <contour>
-      <point x="261" y="390" type="line"/>
+      <point x="251" y="390" type="line"/>
       <point x="608" y="390" type="line"/>
       <point x="620" y="417" type="line"/>
-      <point x="263" y="417" type="line"/>
+      <point x="253" y="417" type="line"/>
     </contour>
   </outline>
   <lib>

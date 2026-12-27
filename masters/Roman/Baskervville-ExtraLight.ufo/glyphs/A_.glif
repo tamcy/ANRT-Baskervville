@@ -40,10 +40,10 @@
       <point x="-14" y="18" type="line"/>
     </contour>
     <contour>
-      <point x="218" y="259" type="line"/>
-      <point x="504" y="259" type="line"/>
-      <point x="492" y="286" type="line"/>
-      <point x="231" y="286" type="line"/>
+      <point x="209" y="259" type="line"/>
+      <point x="515" y="259" type="line"/>
+      <point x="503" y="286" type="line"/>
+      <point x="222" y="286" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -202,3 +202,68 @@ def swap_lining_figures_to_default(
 
     font.features.text = fea
     return swapped
+
+
+def normalize_fea_for_afdko_merger(fea_text: str) -> str:
+    """
+    Normalize ufo2ft-generated AFDKO .fea text for compatibility with the PHP
+    FeatureFileLoader / MarkFeatureParser / FeatureDataMerger pipeline:
+      1. Flatten multi-line `pos base|mark <glyph>\\n <anchor x y> mark @class;`
+         into single-line statements expected by MarkFeatureParser.
+      2. Pad inline glyph class brackets `@MFS_* = [a b];` -> `@MFS_* = [ a b ];`
+         so MarkFeatureParser's class regex matches UseMarkFilteringSet classes.
+      3. Remove `lookup mark2liga* { ... } mark2liga*;` blocks (pos ligature is
+         not handled by MarkFeatureParser and would otherwise serialize empty).
+      4. Add `useExtension` to top-level `lookup kern_*` blocks to prevent
+         16-bit GPOS subtable overflow in large CJK+Latin fonts.
+    """
+    # 1. Flatten multi-line single-anchor `pos base` / `pos mark` statements
+    fea_text = re.sub(
+        r"^([ \t]*pos (?:base|mark) [^\r\n]+?)\r?\n[ \t]+(<anchor [0-9-]+ [0-9-]+> mark @[^;\r\n]+;)",
+        r"\1 \2",
+        fea_text,
+        flags=re.M,
+    )
+
+    # 2. Pad `[...]` -> `[ ... ]` on `@MFS_*` glyph class definitions inside mkmk
+    fea_text = re.sub(
+        r"^([ \t]*@MFS_[^\s=]+\s*=\s*\[)([^\s\]].*?[^\s\[])(\];)",
+        r"\1 \2 \3",
+        fea_text,
+        flags=re.M,
+    )
+
+    # 3. Strip `lookup mark2liga* { ... } mark2liga*;` blocks
+    fea_text = re.sub(
+        r"\r?\n?[ \t]*lookup (mark2liga\w*) \{.*?\}\s*\1;",
+        "",
+        fea_text,
+        flags=re.S,
+    )
+
+    # 4. Add `useExtension` to top-level `lookup kern_* {`
+    fea_text = re.sub(
+        r"^(lookup kern_\w+)\s*\{",
+        r"\1 useExtension {",
+        fea_text,
+        flags=re.M,
+    )
+
+    # 5. Wrap bare `feature liga` / `feature dlig` bodies in named lookups so their
+    #    `lookupflag IgnoreMarks;` does not clash with Source Han Serif's `lookupflag 0` rules.
+    for tag, lookup_name in [("liga", "BASKERVVILLE_LIGA"), ("dlig", "BASKERVVILLE_DLIG")]:
+        pattern = re.compile(rf"^(feature\s+{tag}\s*\{{)(.*?)(\}}\s*{tag}\s*;)", re.S | re.M)
+
+        def _wrap_lookup(m, lname=lookup_name):
+            body = m.group(2)
+            if f"lookup {lname}" in body:
+                return m.group(0)
+            indented = "\n".join(
+                ("    " + line if line.strip() else "") for line in body.strip("\r\n").splitlines()
+            )
+            return f"{m.group(1)}\n    lookup {lname} {{\n{indented}\n    }} {lname};\n{m.group(3)}"
+
+        fea_text = pattern.sub(_wrap_lookup, fea_text)
+
+    return fea_text
+

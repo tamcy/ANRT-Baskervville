@@ -29,7 +29,11 @@ import ufoLib2
 from ufo2ft.featureCompiler import FeatureCompiler
 from ufo2ft.filters.decomposeComponents import DecomposeComponentsFilter
 
-from ufo_transforms import add_extra_space_glyphs, swap_lining_figures_to_default
+from ufo_transforms import (
+    add_extra_space_glyphs,
+    normalize_fea_for_afdko_merger,
+    swap_lining_figures_to_default,
+)
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -60,7 +64,7 @@ def compile_full_fea(font: ufoLib2.Font) -> str:
     fea_text = compiler.features
     # Verify the generated FEA actually compiles to OpenType tables cleanly
     compiler.buildTables()
-    return fea_text
+    return normalize_fea_for_afdko_merger(fea_text)
 
 
 def export_style(

@@ -249,19 +249,32 @@ def normalize_fea_for_afdko_merger(fea_text: str) -> str:
         flags=re.M,
     )
 
-    # 5. Wrap bare `feature liga` / `feature dlig` bodies in named lookups so their
+    # 5. Remove unwanted `sub w w w by w_w_w;` discretionary ligature rule
+    fea_text = re.sub(r"^[ \t]*sub\s+w\s+w\s+w\s+by\s+w_w_w;\r?\n?", "", fea_text, flags=re.M)
+
+    # 6. Wrap bare `feature liga` / `feature dlig` bodies in named lookups so their
     #    `lookupflag IgnoreMarks;` does not clash with Source Han Serif's `lookupflag 0` rules.
+    #    Drop any block that became empty (e.g. Roman `dlig` after removing `w_w_w`).
     for tag, lookup_name in [("liga", "BASKERVVILLE_LIGA"), ("dlig", "BASKERVVILLE_DLIG")]:
-        pattern = re.compile(rf"^(feature\s+{tag}\s*\{{)(.*?)(\}}\s*{tag}\s*;)", re.S | re.M)
+        pattern = re.compile(rf"\r?\n?^(feature\s+{tag}\s*\{{)(.*?)(\}}\s*{tag}\s*;)", re.S | re.M)
 
         def _wrap_lookup(m, lname=lookup_name):
             body = m.group(2)
+            # Check if any actual rule remains (ignore comments, blank lines, and lookupflag)
+            has_rules = any(
+                line.strip()
+                and not line.strip().startswith("#")
+                and not line.strip().startswith("lookupflag ")
+                for line in body.splitlines()
+            )
+            if not has_rules:
+                return ""
             if f"lookup {lname}" in body:
                 return m.group(0)
             indented = "\n".join(
                 ("    " + line if line.strip() else "") for line in body.strip("\r\n").splitlines()
             )
-            return f"{m.group(1)}\n    lookup {lname} {{\n{indented}\n    }} {lname};\n{m.group(3)}"
+            return f"\n{m.group(1)}\n    lookup {lname} {{\n{indented}\n    }} {lname};\n{m.group(3)}"
 
         fea_text = pattern.sub(_wrap_lookup, fea_text)
 

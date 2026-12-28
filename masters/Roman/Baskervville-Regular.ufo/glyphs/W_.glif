@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="W" format="2">
-  <advance height="1293" width="1049"/>
+  <advance height="1293" width="1069"/>
   <unicode hex="0057"/>
   <anchor x="522" y="0" name="bottom"/>
   <anchor x="544" y="710" name="top"/>
@@ -53,10 +53,10 @@
       <point x="283" y="688" type="line"/>
       <point x="283" y="713" type="line"/>
       <point x="135" y="710" type="line"/>
-      <point x="-15" y="713" type="line"/>
-      <point x="-15" y="688" type="line"/>
-      <point x="8" y="683" type="line" smooth="yes"/>
-      <point x="55" y="673"/>
+      <point x="5" y="713" type="line"/>
+      <point x="5" y="688" type="line"/>
+      <point x="28" y="683" type="line" smooth="yes"/>
+      <point x="75" y="673"/>
       <point x="82" y="646"/>
       <point x="99" y="594" type="curve" smooth="yes"/>
     </contour>

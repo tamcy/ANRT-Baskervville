@@ -32,15 +32,12 @@
       <point x="472" y="434" type="curve" smooth="yes"/>
       <point x="494" y="436" type="line"/>
       <point x="492" y="459" type="line"/>
-      <point x="433" y="455" type="line" smooth="yes"/>
-      <point x="403" y="453"/>
-      <point x="379" y="436"/>
-      <point x="369" y="411" type="curve"/>
-      <point x="385" y="412" type="line"/>
-      <point x="380" y="438"/>
-      <point x="360" y="452"/>
-      <point x="324" y="456" type="curve" smooth="yes"/>
-      <point x="294" y="459" type="line"/>
+      <point x="449" y="452"/>
+      <point x="414" y="453"/>
+      <point x="397" y="453" type="curve" smooth="yes"/>
+      <point x="374" y="453"/>
+      <point x="321.5747448463689" y="456.07540584962754"/>
+      <point x="294" y="459" type="curve"/>
       <point x="291" y="436" type="line"/>
       <point x="317" y="433" type="line" smooth="yes"/>
       <point x="358" y="428"/>

@@ -25,6 +25,7 @@ import subprocess
 from pathlib import Path
 from typing import Any
 
+import ufo2ft
 import ufoLib2
 from ufo2ft.featureCompiler import FeatureCompiler
 from ufo2ft.filters.decomposeComponents import DecomposeComponentsFilter
@@ -34,6 +35,16 @@ from ufo_transforms import (
     normalize_fea_for_afdko_merger,
     swap_lining_figures_to_default,
 )
+
+# Guard against accidentally running under an older Python env (e.g. afdko_env with ufo2ft 2.x),
+# which emits `lookup kern_ltr` and multi-anchor `pos base` blocks incompatible with the PHP merger.
+_ufo2ft_major = int(str(getattr(ufo2ft, "__version__", "0")).split(".")[0])
+if _ufo2ft_major < 3:
+    raise SystemExit(
+        f"ERROR: ufo2ft {getattr(ufo2ft, '__version__', 'unknown')} detected, but ufo2ft >= 3.0 is required.\n"
+        f"Please run with the project venv:\n"
+        f'  ANRT-Baskervville\\.venv\\Scripts\\python.exe ANRT-Baskervville\\pipeline\\05_export_merge_assets.py --style all'
+    )
 
 
 ROOT = Path(__file__).resolve().parent.parent

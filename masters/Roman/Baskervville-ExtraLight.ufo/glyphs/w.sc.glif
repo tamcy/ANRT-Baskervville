@@ -33,15 +33,15 @@
       <point x="470" y="438" type="line"/>
       <point x="468" y="457" type="line"/>
       <point x="421" y="451"/>
-      <point x="392" y="449"/>
-      <point x="373" y="449" type="curve" smooth="yes"/>
-      <point x="361" y="449"/>
+      <point x="392" y="450"/>
+      <point x="373" y="450" type="curve" smooth="yes"/>
+      <point x="361" y="450"/>
       <point x="311.404063119497" y="453.90599287360516"/>
       <point x="284" y="457" type="curve"/>
       <point x="280" y="438" type="line"/>
       <point x="307" y="434" type="line" smooth="yes"/>
-      <point x="348" y="429"/>
-      <point x="363" y="406"/>
+      <point x="331" y="430"/>
+      <point x="356" y="392"/>
       <point x="348" y="371" type="curve" smooth="yes"/>
       <point x="223" y="60" type="line"/>
       <point x="244" y="69" type="line"/>
